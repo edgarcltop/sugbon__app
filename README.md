@@ -1,4 +1,4 @@
-# Unique Values
+# Sugbon App
 Simple NPM package to remove duplicate items in array.
 
 # Installation
